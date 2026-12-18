@@ -8,6 +8,6 @@ public class A {
     public A(int num,String name) {
         this.num = num ;
         this.name = name ;
-        this.arr = new arr[num];
+        this.arr = new int[num];
     }
 }
